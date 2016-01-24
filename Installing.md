@@ -12,3 +12,8 @@ docker run -d --name sftp -p 2022:22 -v /srv/daemon-data:/sftp-root -v /srv/daem
 nano config/core.json
 npm start
 ```
+
+```
+npm install -g forever
+forever start src/index.js
+```
