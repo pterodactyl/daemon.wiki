@@ -17,3 +17,7 @@ npm start
 npm install -g forever
 forever start src/index.js
 ```
+
+```
+tail -f logs/info.log -f /logs/error.log | node_modules/bunyan/bin/bunyan -o short
+```
