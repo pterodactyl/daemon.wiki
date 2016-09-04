@@ -1,7 +1,7 @@
 # Installing Pterodactyl Daemon
 
 ### OVH Customers
-Please be aware that OVH installs a modified kernel that does not support important docker features. If you use OVH check your kernel version by running `uname -r`. If your kernel ends in `-xxxx-grs-ipv6-64` you're probably using a non-supported kernel. Please see [this documentation]() for how to fix that.
+Please be aware that OVH installs a modified kernel that does not support important docker features. If you use OVH check your kernel version by running `uname -r`. If your kernel ends in `-xxxx-grs-ipv6-64` you're probably using a non-supported kernel. Please see [[Updating Your OVH Kernel]] for how to fix that.
 
 First we need to install some extra kernel utilities.
 ```
