@@ -1,1 +1,1 @@
-Please see http://pterodactyl-daemon.readme.io
+Please see https://daemon.pterodactyl.io
